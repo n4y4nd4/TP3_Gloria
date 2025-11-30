@@ -1,0 +1,47 @@
+name: Complete Deploy
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    # Simulating environments using matrix or just steps. 
+    # The requirement asks for env vars to differentiate dev, staging, prod.
+    # We will simulate a deployment pipeline that promotes through environments or just picks one based on branch/tag, 
+    # but since it's triggered on main, let's assume it deploys to all or specific ones sequentially.
+    # However, the prompt says "Utilize variáveis de ambiente para diferenciar dev, staging e prod".
+    # Let's create a matrix job to simulate deploying to 3 environments.
+    strategy:
+      matrix:
+        environment: [dev, staging, prod]
+    
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v3
+
+      - name: Set Environment Variables
+        run: |
+          echo "Setting up environment for ${{ matrix.environment }}"
+          # In a real scenario, you might load secrets based on environment
+      
+      - name: Deploy Step
+        env:
+          # Simulating using a secret. In real usage, you'd use ${{ secrets.SOME_SECRET }}
+          # Since we can't know if the user set it, we'll just echo a placeholder if not present.
+          API_KEY: ${{ secrets.API_KEY }}
+        run: |
+          echo "Deploying to ${{ matrix.environment }}..."
+          if [ "${{ matrix.environment }}" == "staging" ]; then
+            echo "Deploy em staging concluído"
+          elif [ "${{ matrix.environment }}" == "prod" ]; then
+             echo "Deploy em produção concluído"
+          else
+             echo "Deploy em dev concluído"
+          fi
+          
+          if [ -n "$API_KEY" ]; then
+            echo "Using secure credentials..."
+          fi
