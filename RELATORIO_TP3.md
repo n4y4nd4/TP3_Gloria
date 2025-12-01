@@ -99,9 +99,8 @@ Este documento serve como base para o relatório em PDF. Preencha as seções de
   - [https://github.com/n4y4nd4/TP3_Gloria]
 
 ### 2. Logs de Debug
-- **Instrução**: Para ativar logs de debug, defina a secret `ACTIONS_STEP_DEBUG` como `true` no repositório.
 - **Evidência**:
-  - [print de uma linha de debug (geralmente prefixada com `##[debug]`)]
+  - ![print de debug](evidencias/debug.png)
 
 ### 3. Mascarar Dados Sensíveis
 - **Explicação**: O GitHub Actions mascara automaticamente secrets conhecidas. Para mascarar outros dados dinamicamente via script, usa-se o comando de workflow `::add-mask::valor`.
@@ -114,5 +113,5 @@ Este documento serve como base para o relatório em PDF. Preencha as seções de
 ### Deploy Completo (`deploy.yml`)
 - **Descrição**: Workflow complexo com múltiplos ambientes.
 - **Evidência**:
-  - [prints das etapas de dev, staging e prod]
+  - ![Log de Execução Deploy](evidencias/deploy.png)
   - [link para a execução no GitHub]
