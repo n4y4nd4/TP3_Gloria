@@ -8,19 +8,19 @@ Este documento serve como base para o relatório em PDF. Preencha as seções de
 - **Descrição**: Workflow que roda em qualquer push e exibe "Hello CI/CD".
 - **Evidência**:
   - ![Log de Execução Hello](evidencias/hello.png)
-  - [https://github.com/n4y4nd4/TP3_Gloria/actions/runs/19806468667/job/56741355292]
+  - [[link para a execução no GitHub](https://github.com/n4y4nd4/TP3_Gloria/actions/runs/19806468667/job/56741355292)]
 
 ### 2. Tests (`tests.yml`)
 - **Descrição**: Workflow disparado em pull_request que faz checkout e roda testes simulados.
 - **Evidência**:
-  - [print do log de execução]
-  - [link para a execução no GitHub]
+  - ![Log de Execução Tests](evidencias/tests.png)
+  - [[link para a execução no GitHub](https://github.com/n4y4nd4/TP3_Gloria/pull/new/feature/test-pr)]
 
 ### 3. Gradle CI (`gradle-ci.yml`)
 - **Descrição**: Workflow para build Java/Gradle na branch main.
 - **Evidência**:
-  - [print do log de execução]
-  - [link para a execução no GitHub]
+  - ![Log de Execução Gradle](evidencias/gradle.png)
+  - [[link para a execução no GitHub](https://github.com/n4y4nd4/TP3_Gloria/actions/runs/19833410934/job/56824815371)]
 
 ---
 
@@ -29,14 +29,14 @@ Este documento serve como base para o relatório em PDF. Preencha as seções de
 ### 1. Env Demo (`env-demo.yml`)
 - **Descrição**: Uso de variável de ambiente `DEPLOY_ENV`.
 - **Evidência**:
-  - [print do log mostrando a variável]
-  - [link para a execução no GitHub]
+  - ![Log de Execução Env Demo](evidencias/env.png)
+  - [[link para a execução no GitHub](https://github.com/n4y4nd4/TP3_Gloria/actions/runs/19833410907/job/56824815267)]
 
 ### 2. Secret Demo (`secret-demo.yml`)
 - **Descrição**: Uso de secrets (`API_KEY`).
 - **Evidência**:
-  - [print do log mostrando "API_KEY configurado"]
-  - [link para a execução no GitHub]
+  - ![Log de Execução Secret Demo](evidencias/secret.png)
+  - [[link para a execução no GitHub](https://github.com/n4y4nd4/TP3_Gloria/actions/runs/19833410908/job/56826147271)]
 
 ### 3. Diferença entre Runners Hospedados e Auto-hospedados
 
@@ -68,14 +68,14 @@ Este documento serve como base para o relatório em PDF. Preencha as seções de
 ### 1. Release Deploy (`release-deploy.yml`)
 - **Descrição**: Disparado ao publicar uma release.
 - **Evidência**:
-  - [print do log de execução]
-  - [link para a execução no GitHub]
+ - ![Log de Execução Release Deploy](evidencias/release.png)
+ - [[link para a execução no GitHub](https://github.com/n4y4nd4/TP3_Gloria/actions/runs/19833991376/job/56826729209)]
 
 ### 2. Matrix Strategy (`matrix-java.yml`)
 - **Descrição**: Roda em Java 11 e 17.
 - **Evidência**:
-  - [print dos dois jobs rodando]
-  - [link para a execução no GitHub]
+ - ![Log de Execução Matrix Strategy](evidencias/matrix.png)
+ - [[link para a execução no GitHub](https://github.com/n4y4nd4/TP3_Gloria/actions/runs/19833991235)]
 
 ### 3. Blue-Green vs Rolling Update
 
@@ -95,8 +95,8 @@ Este documento serve como base para o relatório em PDF. Preencha as seções de
 
 ### 1. Badge de Status
 - **Evidência**:
-  - [print do README com a badge]
-  - [Link do repositório]
+  - ![Badge de Status](evidencias/badge.png)
+  - [https://github.com/n4y4nd4/TP3_Gloria]
 
 ### 2. Logs de Debug
 - **Instrução**: Para ativar logs de debug, defina a secret `ACTIONS_STEP_DEBUG` como `true` no repositório.
