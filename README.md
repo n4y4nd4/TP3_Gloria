@@ -2,8 +2,7 @@
 
 Este repositório contém os exercícios práticos do TP3 sobre GitHub Actions.
 
-![Status Badge](https://github.com/SEU_USUARIO/SEU_REPO/actions/workflows/hello.yml/badge.svg)
-*(Substitua SEU_USUARIO e SEU_REPO pelos seus dados reais para a badge funcionar)*
+![Status Badge](https://github.com/n4y4nd4/TP3_Gloria/actions/workflows/hello.yml/badge.svg)
 
 ## Estrutura
 - `.github/workflows/`: Contém todos os arquivos YAML criados.
