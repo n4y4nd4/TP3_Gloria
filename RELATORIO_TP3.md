@@ -7,8 +7,8 @@ Este documento serve como base para o relatório em PDF. Preencha as seções de
 ### 1. Hello World (`hello.yml`)
 - **Descrição**: Workflow que roda em qualquer push e exibe "Hello CI/CD".
 - **Evidência**:
-  - [print do log de execução]
-  - [link para a execução no GitHub]
+  - ![Log de Execução Hello](evidencias/hello.png)
+  - [https://github.com/n4y4nd4/TP3_Gloria/actions/runs/19806468667/job/56741355292]
 
 ### 2. Tests (`tests.yml`)
 - **Descrição**: Workflow disparado em pull_request que faz checkout e roda testes simulados.
